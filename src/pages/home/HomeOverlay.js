@@ -7,7 +7,12 @@ import './HomeOverlay.css';
 import Shapes from './svgComponents/shapes';
 import ShapesLeft from './svgComponents/shapesLeft';
 
-let upcomingDates = [];
+let upcomingDates = [
+  {
+    text: `Willow Creek Theatre (Iowa City, IA) 8:00 PM 11/27/2026`,
+    link: 'https://www.eventbrite.com/e/act-ii-music-tickets-2004862821669?aff=ebdssbdestsearch&dsrp_sid=40fdc378-8bef-4807-8370-99ea3b9a166c&dsrp_item_id=2004862821669'
+  }
+];
 
 let pastDates = [
   `Short's Burgers Eastside (Iowa City, IA) 10/22/2026`,
@@ -74,7 +79,7 @@ const HomeOverlay = () => {
             <div id="home-main-box">
               <div id="dates">
                 <h3 id="upcoming-dates">Upcoming Dates</h3>
-                <div className="date-line">None. Check back later!</div>
+                {/* <div className="date-line">None. Check back later!</div> */}
                 {upcomingDates.map((item, index) => (
                   <div className="date-line" key={index}>
                     {item.text} -{' '}
