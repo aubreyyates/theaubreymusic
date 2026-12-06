@@ -9,12 +9,13 @@ import ShapesLeft from './svgComponents/shapesLeft';
 
 let upcomingDates = [
   {
-    text: `Willow Creek Theatre (Iowa City, IA) 8:00 PM 11/27/2026`,
-    link: 'https://www.eventbrite.com/e/act-ii-music-tickets-2004862821669?aff=ebdssbdestsearch&dsrp_sid=40fdc378-8bef-4807-8370-99ea3b9a166c&dsrp_item_id=2004862821669'
+    text: `Willow Creek Theatre (Iowa City, IA) 6:00 PM 12/13/2026`,
+    link: 'https://willowcreektheatre.org/'
   }
 ];
 
 let pastDates = [
+  `Willow Creek Theatre (Iowa City, IA) 11/27/2026`,
   `Short's Burgers Eastside (Iowa City, IA) 10/22/2026`,
   `Willow Creek Theatre (Iowa City, IA) 08/28/2026`,
   `Short's Burgers Eastside (Iowa City, IA) 08/27/2026`,
