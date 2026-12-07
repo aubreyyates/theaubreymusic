@@ -2,15 +2,12 @@
 import { Grid } from '@mui/material';
 // import VerticalBars from 'components/VerticalBars';
 
-import giveYouTheReason from '../home/audio/Give-You-The-Reason.mp3';
-import brightestLight from '../home/audio/Brightest-Light.mp3';
+// import giveYouTheReason from '../home/audio/Give-You-The-Reason.mp3';
+import brightestLight from '../home/audio/Brightest-Light-6.32.mp3';
 
 import './Music.css';
 
-const TRACKS = [
-  { src: giveYouTheReason, title: 'Give You The Reason' },
-  { src: brightestLight, title: 'Brightest Light' }
-];
+const TRACKS = [{ src: brightestLight, title: 'Brightest Light' }];
 
 // ==============================|| DASHBOARD - DEFAULT ||============================== //
 
